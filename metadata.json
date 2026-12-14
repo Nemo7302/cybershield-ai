@@ -1,0 +1,6 @@
+{
+  "name": "CyberShield AI - Citizen Cyber Defense Assistant",
+  "description": "A lightweight, AI-driven personal cyber defense assistant for Indian citizens. Demonstrates behavior-aware trust scoring, multi-event threat correlation, plain-language explainability, and simulated real-time fraud replay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
